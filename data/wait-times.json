@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:15:29.922951+08:00",
+  "generated_at": "2026-12-05T09:13:10.427757+08:00",
   "sources": {
     "nuhs": {
       "status": "ok",
@@ -9,22 +9,22 @@
         "bed_hr": 1
       },
       "nuh": {
-        "waiting": 13,
-        "doctor_hr": 4,
-        "bed_hr": 37
+        "waiting": 4,
+        "doctor_hr": 1,
+        "bed_hr": 19
       },
       "ntfgh": {
-        "waiting": 5,
-        "doctor_hr": 2,
-        "bed_hr": 11
+        "waiting": 4,
+        "doctor_hr": 1,
+        "bed_hr": 17
       },
       "nuhc": {
         "waiting": 1,
         "doctor_hr": 1,
-        "bed_hr": 1
+        "bed_hr": 2
       },
-      "origin_updated": "05 Dec 2026, 02:02:33 AM",
-      "fetched_at": "2026-12-05T02:15:54.658602+08:00",
+      "origin_updated": "05 Dec 2026, 09:00:24 AM",
+      "fetched_at": "2026-12-05T09:13:17.422883+08:00",
       "source_url": "https://www.nuhs.edu.sg/patient-care/emergency-department-wait-times"
     },
     "ttsh": {
